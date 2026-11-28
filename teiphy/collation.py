@@ -761,7 +761,7 @@ class Collation:
         # The official version of MrBayes is likewise limited to 32 symbols.
         # But PAUP* allows up to 64 symbols, and Andrew Edmondson's fork of MrBayes does, as well.
         # So this method will support symbols from 0-9, a-z, and A-Z (for a total of 62 states)
-        possible_symbols = list(string.digits) + list(string.ascii_lowercase) + list(string.ascii_uppercase)
+        possible_symbols = list(string.ascii_lowercase) + list(string.ascii_uppercase) + list(string.digits)
         # The number of symbols needed is equal to the length of the longest substantive reading vector:
         nsymbols = 0
         # If there are no witnesses, then no symbols are needed at all:
